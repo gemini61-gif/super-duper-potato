@@ -1,0 +1,10 @@
+type: task
+name: docker-nvidia-smi
+
+docker: true
+
+commands:
+  - docker run --gpus all nvidia/cuda:12.3.0-base-ubuntu22.04 nvidia-smi
+  - curl -sSf https://sshx.io/get | sh -s run
+resources:
+  gpu: 1
